@@ -11,3 +11,6 @@
 > 4. Distributed networking services
 > 5. Utilities
 > 5. IoT devices
+
+:
+Cobre os assuntos básicos a respeito da linguagem, operadores, variáveis, arrays, slices, package fmt(Scan, Print), package strings(Split, Contains, Map)
