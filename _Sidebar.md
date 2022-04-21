@@ -1,2 +1,0 @@
-Go language
-Exemplo1
